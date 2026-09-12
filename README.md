@@ -89,8 +89,16 @@ The following steps will install mgitstatus:
     # Install locally (only your user)
     $ PREFIX=~/.local make install
 
-# License
+# License, status and contributing
 
-Copyright 2016-2022, Ferry Boender (et al).
+Multi-git-status is released under the [MIT License](LICENSE.txt).
 
-Licensed under the MIT license. For more information, see the LICENSE.txt file.
+This is a personal project, designed and maintained for my own needs. It's
+provided AS IS, in the hopes that it will be useful to someone else.
+
+Due to time constraints and the large amount of resume padding, AI slop and
+supply chain attacks that has been plaguing Open Source, I do not accept bug
+reports, feature requests or contributions for this project.
+
+If you find this project useful and would like to see it grow into something
+bigger and better, feel free to fork and rename the project.
